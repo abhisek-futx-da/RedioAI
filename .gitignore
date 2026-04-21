@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+demo_last_run.json
+swagger_claim_api_demo.png
+test_claim.pdf
